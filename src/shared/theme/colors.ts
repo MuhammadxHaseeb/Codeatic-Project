@@ -37,6 +37,7 @@ export const colors = {
   action_pressed:    palette.teal_700,
   action_disabled:   palette.paper_300,
   action_border:     palette.teal_700,
+  custom:            palette.teal_050,
 
   // inputs
   input_border:      palette.paper_300,
