@@ -1,8 +1,8 @@
-import { create } from 'zustand';
+import { create } from "zustand";
 
-import type { User } from '../Model/User';
+import type { User } from "../models/User";
 
-type AuthStatus = 'loading' | 'authenticated' | 'unauthenticated';
+type AuthStatus = "loading" | "authenticated" | "unauthenticated";
 
 type AuthState = {
   user: User | null;
@@ -15,9 +15,9 @@ type AuthState = {
 
 export const useAuthStore = create<AuthState>((set) => ({
   user: null,
-  status: 'loading',
+  status: "loading",
 
-  setUser: (user) => set({ user, status: 'authenticated' }),
-  clearUser: () => set({ user: null, status: 'unauthenticated' }),
-  setUnauthenticated: () => set({ user: null, status: 'unauthenticated' }),
+  setUser: (user) => set({ user, status: "authenticated" }),
+  clearUser: () => set({ user: null, status: "unauthenticated" }),
+  setUnauthenticated: () => set({ user: null, status: "unauthenticated" }),
 }));
